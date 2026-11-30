@@ -1,16 +1,16 @@
-# 🚀 Linux Autoconfig
+# Linux Autoconfig
 
-Welcome! This is a collection of scripts designed to turn a fresh Arch-based installation into a fully-functional development environment.
+This is a collection of scripts designed to turn a fresh Arch-based installation into a fully-functional development environment.
 
 ---
 
-## 📦 What’s Inside?
+## Content :
 
 The base script handles the core heavy lifting for a clean, productive system:
 
 * **Package Managers:** Installs `yay` (AUR helper) and `flatpak`.
 * **Shell Experience:**
-    * **Custom `.bashrc`** for productivity.
+    * **Custom `.bashrc`** for ease of use.
     * **Starship Prompt:** Styled with the **Catppuccin Mocha** theme.
     * **Fastfetch:** Custom configuration for a clean system summary.
 * **Editor (LazyVim):** 
@@ -18,7 +18,7 @@ The base script handles the core heavy lifting for a clean, productive system:
 
 ---
 
-## 🪾 Omarchy Setup (The Fork)
+## Omarchy Setup (The Fork)
 
 I also maintain a specialized fork called **omarchy_autoconfig**. This version includes everything above plus:
 
@@ -27,10 +27,7 @@ I also maintain a specialized fork called **omarchy_autoconfig**. This version i
 
 ---
 
-## 🛠️ Installation
-
-> [!WARNING]  
-> Always review scripts before running them on your system.
+## Installation
 
 ```bash
 # Clone the repository
